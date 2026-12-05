@@ -9,7 +9,8 @@ IJUtilMonは、IchigoJam実機の画面をパソコンに表示し、同じウ�
 | 環境 | 配布ファイル | 起動方法 |
 | --- | --- | --- |
 | macOS（Apple Silicon） | `IJUtilMon-…-macOS-arm64.zip` | ZIPを展開し、`IJUtilMon.app` を開きます。 |
-| Windows（x64） | `IJUtilMon-…-Windows-x64.zip` | ZIPをすべて展開し、フォルダ内の `IJUtilMon.exe` を開きます。 |
+| Windows（x64） | `IJUtilMon-…-Windows-x64-Setup.exe` | インストーラーを開きます。デスクトップショートカットは既定で作成されます。 |
+| Windows（x64、ZIP版） | `IJUtilMon-…-Windows-x64.zip` | ZIPをすべて展開し、フォルダ内の `IJUtilMon.exe` を開きます。 |
 
 GitHub Releasesは配布ファイルのダウンロード先です。アプリの署名・公証の有無は、各リリースの説明を確認してください。OSのセキュリティ設定は有効なままご利用ください。
 

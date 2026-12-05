@@ -1,0 +1,27 @@
+# IJUtilMon
+
+IJUtilMonは、IchigoJam実機の画面をパソコンに表示し、同じウインドウから操作するためのアプリです。シリアル接続と通信ログを左側に、モニターを右側に配置しています。
+
+## ダウンロード
+
+配布ファイルは [GitHub Releases](https://github.com/micutil/IJUtilMon/releases) の各バージョンの「Assets」から取得できます。
+
+| 環境 | 配布ファイル | 起動方法 |
+| --- | --- | --- |
+| macOS（Apple Silicon） | `IJUtilMon-…-macOS-arm64.zip` | ZIPを展開し、`IJUtilMon.app` を開きます。 |
+| Windows（x64） | `IJUtilMon-…-Windows-x64.zip` | ZIPをすべて展開し、フォルダ内の `IJUtilMon.exe` を開きます。 |
+
+GitHub Releasesは配布ファイルのダウンロード先です。アプリの署名・公証の有無は、各リリースの説明を確認してください。OSのセキュリティ設定は有効なままご利用ください。
+
+## 使い方
+
+1. IchigoJamをシリアル接続し、IJUtilMonを起動します。
+2. 左側の接続先とボーレートを選び、「接続」を押します。
+3. 右側のモニターで画面を確認します。モニターをクリックすると、キーボード入力や貼り付けが使えます。
+4. IJUtilitiesを使っていた場合は、環境設定の「IJUtilitiesの設定を読み込む…」で共通設定を取り込めます。
+
+同梱の `IchigoJam_App` または `IchigoJam_App.exe` は、オプションのAppエミュレーター用です。見つからない場合は、環境設定で展開先の実行ファイルを選択してください。
+
+## ライセンスと免責
+
+IJUtilMon本体はMicono Utilitiesの著作物です。このリポジトリではビルド済みアプリと配布資料を提供します。利用条件と免責は [LICENSE.txt](LICENSE.txt)、同梱素材とコンポーネントの表記は [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) をご覧ください。

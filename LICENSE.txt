@@ -1,0 +1,15 @@
+IJUtilMon 利用条件
+
+Copyright (c) 2026 Micono Utilities. All rights reserved.
+
+Micono Utilitiesが公開するIJUtilMonの実行ファイルは、
+ダウンロードしてインストールし、使用できます。
+
+IJUtilMon本体の著作権はMicono Utilitiesに帰属します。
+同梱の第三者コンポーネントや素材には、それぞれのライセンスが適用されます。
+詳細は THIRD-PARTY-NOTICES.md を参照してください。
+
+本ソフトウェアは現状のまま提供されます。法令で認められる範囲で、
+動作、特定の用途への適合性、データの保持について、明示・黙示を問わず
+保証しません。使用または使用できないことによって生じた損害について、
+法令で認められる範囲で、Micono Utilitiesは責任を負いません。

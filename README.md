@@ -34,6 +34,12 @@ GitHub Releasesは配布ファイルのダウンロード先です。OSのセキ
 
 同梱の `IJUtilities_App` または `IJUtilities_App.exe` は、オプションのAppエミュレーター用です。見つからない場合は、環境設定で展開先の実行ファイルを選択してください。
 
+### UTF-8文字を含むプログラムの貼り付け（MisoJam / GochuJam / SpiceJam向け）
+日本語（漢字・ひらがな・カタカナ）・ハングル・多言語文字などの UTF-8 文字を含むプログラムを転送する場合は、通常の貼り付け（`Cmd+V` / `Ctrl+V`）ではなく、メニューバーの **「編集」→「UTF-8 ペースト (Miso/Gochu/SpiceJam)」** を使用してください（ver 1.0.3〜）。
+
+- 通常の「ペースト」は従来通り標準 IchigoJam 向けの 1バイト文字変換（ASCII＋半角カナ）として動作します。
+- 「UTF-8 ペースト」を使うと、クリップボードのテキストを UTF-8 バイト列のままシリアル送信します（事前に実機側を ASCII 入力モード `?"MJ IM0"` にしてから実行するとコマンドや行番号が変換されずに確実に入力できます）。
+
 ## ライセンスと免責
 
 IJUtilMon本体はMicono Utilitiesの著作物です。このリポジトリではビルド済みアプリと配布資料を提供します。利用条件と免責は [LICENSE.txt](LICENSE.txt)、同梱素材とコンポーネントの表記は [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) をご覧ください。
